@@ -1,0 +1,1 @@
+[Lihat di sini](https://make.wordpress.org/polyglots/teams/?locale=id_ID)
