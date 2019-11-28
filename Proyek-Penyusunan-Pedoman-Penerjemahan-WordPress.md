@@ -1,4 +1,4 @@
-**Tujuan: **
+**Tujuan:**
 
 WordPress telah diterjemahkan ke dalam lebih dari 80 bahasa. Sebagian besar penerjemahannya dilakukan oleh sukarelawan kami yang hebat (terima kasih, semuanya!). Panduan Penerjemahan memberikan informasi bagi penerjemah, agar pengalaman menggunakan WordPress terjemahan sama hebatnya dengan versi Bahasa Inggris.
 
