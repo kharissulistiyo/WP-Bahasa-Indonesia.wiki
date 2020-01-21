@@ -5,3 +5,4 @@
 
 ![Pontoon by Mozilla](https://raw.githubusercontent.com/kharissulistiyo/WP-Bahasa-Indonesia/master/pontoon-mozilla.gif)
 
+* Glossary WP: https://www.wpglossary.net/
